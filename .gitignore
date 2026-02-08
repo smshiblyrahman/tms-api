@@ -1,0 +1,35 @@
+# Byte-code files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.env
+.venv
+venv/
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Database
+*.sqlite3
+
+# Docker
+.dockerignore
+
+# alembic
+versions/
+
+# pytest cache
+.pytest_cache/
+.coverage
+htmlcov/
